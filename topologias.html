@@ -1,0 +1,27 @@
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Topologías · laboratorio de interacciones visuales</title>  <script type="module" crossorigin src="/visual-interaction-lab-preview/assets/topologias-B4rhxjZA.js"></script>
+  <link rel="modulepreload" crossorigin href="/visual-interaction-lab-preview/assets/config-qhFkpwQu.js">
+  <link rel="stylesheet" crossorigin href="/visual-interaction-lab-preview/assets/topologias-gwpZnj0T.css">
+</head><body>
+<header class="topo-header">
+ <p class="topo-eyebrow">TOPOLOGÍAS · PRUEBAS · NO SON RESULTADOS FINALES</p>
+ <h1>Topologías de red</h1>
+ <p class="topo-intro">Elige una topología de la lista. Cada una muestra un camino completo entre equipos, salto a salto. Todas son pruebas visuales: no son versiones finales.</p>
+ <a class="topo-back-lab" href="index.html">← Volver al taller</a>
+</header>
+<main class="topo-main">
+ <section id="topology-menu" class="topo-menu" aria-label="Lista de topologías">
+  <h2 class="topo-menu-title">Qué topologías hay</h2>
+  <p class="topo-note">Son pruebas visuales. Pueden tener fallos de dibujo y de encaje.</p>
+  <ul id="topology-list" class="topo-list"></ul>
+ </section>
+ <section id="topology-viewer" class="topo-viewer" aria-label="Topología abierta" hidden>
+  <div class="topo-viewer-bar">
+   <button id="topology-back" type="button" class="topo-back">← Menú de topologías</button>
+   <h2 id="viewer-title"></h2>
+   <a id="viewer-open" class="topo-open" href="#" target="_blank" rel="noopener">Pantalla completa ↗</a>
+  </div>
+  <p class="topo-note topo-note-viewer">Prueba visual del laboratorio. No es un resultado final.</p>
+  <div class="topo-frame-wrap"><iframe id="topology-frame" title="Topología"></iframe></div>
+ </section>
+</main>
+</body></html>
